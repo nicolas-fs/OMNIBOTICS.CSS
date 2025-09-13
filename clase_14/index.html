@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title class="robot-style">El futuro que te acompaña</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"
+      integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./assets/img/favicons/favicon-16x16.png"
+    />
+    <link rel="stylesheet" type="text/css" href="./assets/styles.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/mediaqueries.css" />
+    <link rel="stylesheet" type="text/css" href="./assets/animaciones.css" />
+  </head>
+  <body>
+    <header class="header-size">
+      
+      <nav >
+        <label for="menu-toggle" class="menu-toggle">
+          <img src="./assets/img/menu.png" alt="Menú desplegable" />
+        </label>
+        <input type="checkbox" id="menu-toggle" />
+     <nav class="navbar">
+        <a href="#" class="logo">
+            
+            OmniBOTICS
+        </a>
+        
+        <ul class="nav-links">
+            <li><a href="#">Inicio</a></li>
+            <li><a href="#">Productos</a></li>
+            <li><a href="#">Info</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+
+        
+        <div class="auth-buttons">
+            <button class="login-btn" id="loginButton">Iniciar Sesión</button>
+            <button class="signup-btn">Registrarse</button>
+        </div>
+    </nav>
+
+    <div class="login-modal" id="loginModal">
+        <div class="login-content">
+            <span class="close-btn" id="closeModal">&times;</span>
+            <h2>Iniciar Sesión</h2>
+            <form>
+                <div class="input-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" placeholder="tu@email.com" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" placeholder="Tu contraseña" required>
+                </div>
+                
+                <div class="remember-forgot">
+                    <label>
+                        <input type="checkbox"> Recordarme
+                    </label>
+                    <a href="#">¿Olvidaste tu contraseña?</a>
+                </div>
+                
+                <button type="submit" class="submit-btn">Ingresar</button>
+                
+                <div class="social-login">
+                    <p>o ingresa con</p>
+                    <div class="social-icons">
+                        <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="google"><i class="fab fa-google"></i></a>
+                        <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+        <label for="cart-toggle" class="cart-toggle">
+          <i class="fa-solid fa-cart-shopping cart-icon"></i>
+        </label>
+        <input type="checkbox" id="cart-toggle" />
+        <div class="cart">
+          <h3>FRIENDLY - ROBOTS - KIDS</h3>
+          <div class="cart-product">
+            <img src="./assets/img/cart/ROBOT1.png" alt="" />
+            <div>
+              <h5>Messi</h5>
+              <p>Current bid</p>
+              <span>4.8 ETH</span>
+            </div>
+            <div class="cart-product-handler">
+              <button>-</button>
+              <p>1</p>
+              <button>+</button>
+            </div>
+          </div>
+          <div class="cart-product">
+            <img src="./assets/img/cart/ROBOT2.png" alt="" />
+            <div>
+              <h5>Messi</h5>
+              <p>Current bid</p>
+              <span>4.8 ETH</span>
+            </div>
+            <div class="cart-product-handler">
+              <button>-</button>
+              <p>1</p>
+              <button>+</button>
+            </div>
+          </div>
+          <div class="cart-product">
+            <img src="./assets/img/cart/ROBOT4.png" alt="" />
+            <div>
+              <h5>Messi</h5>
+              <p>Current bid</p>
+              <span>4.8 ETH</span>
+            </div>
+            <div class="cart-product-handler">
+              <button>-</button>
+              <p>1</p>
+              <button>+</button>
+            </div>
+          </div>
+          <div class="cart-product">
+            <img src="./assets/img/cart/ROBOTNUEVO.png" alt="" />
+            <div>
+              <h5>Messi</h5>
+              <p>Current bid</p>
+              <span>4.8 ETH</span>
+            </div>
+            <div class="cart-product-handler">
+              <button>-</button>
+              <p>1</p>
+              <button>+</button>
+            </div>
+          </div>
+          <div class="cart-product">
+            <img src="./assets/img/cart/ROBOT3.png" alt="" />
+            <div>
+              <h5>Messi</h5>
+              <p>Current bid</p>
+              <span>4.8 ETH</span>
+            </div>
+            <div class="cart-product-handler">
+              <button>-</button>
+              <p>1</p>
+              <button>+</button>
+            </div>
+          </div>
+          <hr />
+          <div class="cart-price">
+            <b>Total:</b>
+            <span>18.3 ETH </span>
+          </div>
+          <button class="cart-button">Comprar</button>
+        </div>
+        <div class="overlay"></div>
+      </nav>
+    </header>
+    <main>
+      <section class="hero-section" id="home">
+        <div class="hero-info">
+          <p class="pre-titulo">En OmniBotics, liberamos tu potencial</p>
+          <hr>
+          <h1 class="titulo-robot">La robotica que te asiste,</h1>
+          <p class="hero-info-paragraph">
+           OmniBotics es una empresa pionera en el desarrollo de soluciones robóticas avanzadas, diseñadas para transformar la vida cotidiana y optimizar los entornos laborales.Creando robots con Inteligencia Artificial que no solo realizan tareas, sino que también se integran de manera intuitiva y segura en tu hogar y en tu empresa OmniBotics.
+          </p>
+    
+          <div><button><a class="hero-link" href="#">Become the future</a></div></button>
+        </div>
+        <div class="hero-card">
+          <img class="animationpulse" src="./assetS/img/products/ROBOT 1.jpg" />
+          <div class="hero-card-title">
+            <h3>"Robot IA PRO MAX"</h3>
+            <span>10</span>
+          </div>
+          <div class="hero-card-creator">
+            <div class="hero-card-creator-info">
+              <img class="logotype" src="./assets/img/products/logo.avif" alt="" />
+              <div>
+                <p class="hero-card-info-small">Creador</p>
+                <p>Nicolas Marquez</p>
+              </div>
+            </div>
+            <div>
+              <p class="hero-card-info-small">Value</p>
+              <p><b>$55.000 USD</b></p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="info-section">
+        <h2>La automatización que te da tiempo para lo que realmente importa</h2>
+    
+      </section>
+      <section class="discover-section" id="discover">
+        <div class="discover-info">
+          <h2>Robots que no solo trabajan, sino que transforman tu negocio.</h2>
+          <div class="discover-info-description">
+            <p>
+              En OmniBotics, liberamos tu potencial. Nuestros robots inteligentes se encargan de las tareas pesadas y repetitivas para darte lo más valioso: tiempo para vivir. Con nosotros, el futuro de la asistencia inteligente es hoy.
+            </p>
+            <a href="#">Empezar ahora</a>
+          </div>
+        </div>
+        <div class="discover-img-container">
+          <div class="img-container">
+            <img
+              src="./assets/img/products/compañero.webp"
+              alt="Darth Vader"
+            />
+          </div>
+          <div class="img-container">
+            <img src="/web/clase_14/assets/img/products/DOGBOT.webp" alt="Trooper" />
+          </div>
+          <div class="img-container">
+            <img src="./assets/img/products/centinelabot.jpg" alt="Yoda" />
+          </div>
+        </div>
+            <div class="info-cards-container">
+          <div class="info-card">
+            <img src="/assets/img/info/info-icon.jpg" alt="" />
+            <h3>Companion</h3>
+            <p>más que una máquina, Companion es un miembro más de la familia. Con su módulo de IA "Empathy Engine", puede reconocer rostros y entender las emociones, sirviendo como un compañero interactivo para los más pequeños o para adultos mayores. Te ayuda a recordar citas, reproducir música y controlar dispositivos inteligentes en casa, siempre con una voz amigable y un movimiento suave y seguro.
+             
+            </p>
+          </div>
+          <div class="info-card"> 
+            <img src="/assets/img/info/info-icon.jpg" alt="" />
+            <h3>DOGBOT</h3>
+            <p>El perro robótico Unitree Go2 PRO es un robot cuadrúpedo biónico inteligente avanzado con un sistema de reconocimiento significativamente mejorado. Incorpora el LIDAR 4D L1 de desarrollo propio de Unitree, que ofrece un reconocimiento ultra amplio hemisférico de 360° x 90° con mínimos puntos ciegos y un alcance de detección a partir de 0,05 metros. Esto permite al Go2 navegar y reconocer cualquier terreno con eficacia.
+
+              
+            </p>
+          </div>
+          <div class="info-card">
+            <img src="/assets/img/info/info-icon.jpg" alt="" />
+            <h3>Sentinel</h3>
+            <p>Sentinel es el guardián inteligente para tu negocio. Con sensores de visión infrarroja y un sistema de IA "PerimeterGuard", patrulla almacenes, obras de construcción y fábricas, detectando cualquier anomalía o intruso. Sentinel no solo te alerta en tiempo real, sino que también puede documentar eventos y comunicarse con el personal de seguridad, garantizando un entorno de trabajo seguro
+             
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="products-section" id="products">
+        <h2>Encarga tu propio robot personalizado para todos los tipos de tareas que conllevan las disintos vidas que creamos en OmniBotics nos preocupas
+        <div class="products-selector">
+          <button class="selected">MODELOS EN PROMOCION</button>
+          <button>Unitree Go2 PRO </button>
+          <button>MODELO ROBOT</button>
+          <button>MODELO ROBOT </button>
+          <button>MODELO ROBOT </button>
+          <button>MODELO ROBOT </button>
+          <button>MODELO ROBOT </button>
+        </div>
+         <section class="about-us">
+        <div class="section-title">
+            <h2>El Futuro de la Interacción Humano-Robot</h2>
+            <p>En Nexus Robotics, creamos los androides más avanzados para transformar la forma en que vivimos y trabajamos</p>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-brain"></i>
+                <h3>Inteligencia Artificial Avanzada</h3>
+                <p>Nuestros robots cuentan con sistemas de IA de última generación que les permiten aprender, adaptarse y tomar decisiones en tiempo real.</p>
+            </div>
+            
+            <div class="feature">
+                <i class="fas fa-hands-helping"></i>
+                <h3>Interacción Natural</h3>
+                <p>Diseñados para interactuar con humanos de forma intuitiva, con reconocimiento de voz, gestos y expresiones faciales.</p>
+            </div>
+            
+            <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Seguridad Garantizada</h3>
+                <p>Sistemas de seguridad multicapa que garantizan la protección de datos y la operación segura en cualquier entorno.</p>
+            </div>
+        </div>
+        
+        <div class="benefits">
+            <h3>Ventajas de Nuestros Robots Humanoides</h3>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="benefit-content">
+                        <h4>Productividad</h4>
+                        <p>Automatizan tareas repetitivas, aumentando la eficiencia operativa.</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <div class="benefit-content">
+                        <h4>Asistencia</h4>
+                        <p>Ideales para cuidado de ancianos y personas con movilidad reducida.</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="benefit-content">
+                        <h4>Educación</h4>
+                        <p>Herramientas perfectas para enseñanza interactiva y aprendizaje personalizado.</p>
+                    </div>
+                </div>
+                
+                <div class="benefit-item">
+                    <div class="benefit-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="benefit-content">
+                        <h4>Hogar Inteligente</h4>
+                        <p>Gestión automatizada de tareas domésticas y entretenimiento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="stats">
+            <div class="stat">
+                <i class="fas fa-robot"></i>
+                <h4>500+</h4>
+                <p>Robots Desplegados</p>
+            </div>
+            
+            <div class="stat">
+                <i class="fas fa-smile"></i>
+                <h4>98%</h4>
+                <p>Satisfacción del Cliente</p>
+            </div>
+            
+            <div class="stat">
+                <i class="fas fa-globe"></i>
+                <h4>25+</h4>
+                <p>Países</p>
+            </div>
+            
+            <div class="stat">
+                <i class="fas fa-award"></i>
+                <h4>12</h4>
+                <p>Premios Internacionales</p>
+            </div>
+        </div>
+    </section>
+
+        <!-- <div class="products-container">
+          <div class="product">
+            <img src="./assets/img/products/daovinci.png" alt="Golden Messi" />
+            <div class="product-info-line">
+              <h3>Golden Messi</h3>
+              <p>Current Bid</p>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/user.png" alt="" />
+                <p>@thetroncous</p>
+              </div>
+              <span>6.89 eTH</span>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/fire.png" alt="" />
+                <span>05:12:07 </span>
+              </div>
+              <button>Add</button>
+            </div>
+          </div>
+          <div class="product">
+            <img src="./assets/img/products/fangster.png" alt="El Diego" />
+            <div class="product-info-line">
+              <h3>Diego Maradona</h3>
+              <p>Current Bid</p>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/user.png" alt="" />
+                <p>@kirik8</p>
+              </div>
+              <span>5.89 eTH</span>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/fire.png" alt="" />
+                <span>05:12:07 </span>
+              </div>
+              <button>Add</button>
+            </div>
+          </div>
+          <div class="product">
+            <img src="./assets/img/products/sherbet.png" alt="Lionel Messi" />
+            <div class="product-info-line">
+              <h3>L10nel Messi</h3>
+              <p>Current Bid</p>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/user.png" alt="" />
+                <p>@FD10S</p>
+              </div>
+              <span>4.89 eTH</span>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/fire.png" alt="" />
+                <span>05:12:07 </span>
+              </div>
+              <button>Add</button>
+            </div>
+          </div>
+          <div class="product">
+            <img
+              src="./assets/img/products/cutemonkey.png"
+              alt="Michael schumacher"
+            />
+            <div class="product-info-line">
+              <h3>M. Schumacher</h3>
+              <p>Current Bid</p>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/user.png" alt="" />
+                <p>@Urastream</p>
+              </div>
+              <span>3.67 eTH</span>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/fire.png" alt="" />
+                <span>05:12:07 </span>
+              </div>
+              <button>Add</button>
+            </div>
+          </div>
+          <div class="product">
+            <img
+              src="./assets/img/products/cuteshiba.png"
+              alt="Fernando Alonso"
+            />
+            <div class="product-info-line">
+              <h3>Fernando Alonso</h3>
+              <p>Current Bid</p>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/user.png" alt="" />
+                <p>@Gulineta</p>
+              </div>
+              <span>4.52 eTH</span>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/fire.png" alt="" />
+                <span>05:12:07 </span>
+              </div>
+              <button>Add</button>
+            </div>
+          </div>
+          <div class="product">
+            <img
+              src="./assets/img/products/toretto.png"
+              alt="Dominic Toretto"
+            />
+            <div class="product-info-line">
+              <h3>Toretto</h3>
+              <p>Current Bid</p>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/user.png" alt="" />
+                <p>@HardBena</p>
+              </div>
+              <span>7.33 eTH</span>
+            </div>
+            <div class="product-info-line">
+              <div>
+                <img src="./assets/img/fire.png" alt="" />
+                <span>05:12:07 </span>
+              </div>
+              <button>Add</button>
+            </div>
+          </div>
+        </div>
+        <button class="view-more-btn">Ver más</button>
+      </section>
+      <footer>
+        <div>
+          <a href="#" class="footer-link">Términos de Uso </a>
+          <a href="#" class="footer-link">Trabajá con Nosotros </a>
+          <a href="#" class="footer-link">Soporte</a>
+        </div>
+        <p>Hecho con ❤️ en <b>NUCBACRYPTO</b></p>
+      </footer>
+    </main>
+  </body>
+</html> -->
